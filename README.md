@@ -2,8 +2,6 @@
 
 > **Codename:** `COVENANT`
 
-![Azazel-Fabric Banner](assets/branding/Azazel-Fabric_Banner.png)
-
 Shared contracts and interoperability foundation for the Azazel System.
 
 > Formal series name **Azazel-Fabric Contract** (**AZ-05**), ratified
