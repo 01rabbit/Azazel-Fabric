@@ -8,6 +8,13 @@ release corresponds to a `vX.Y.Z` tag and GitHub Release on
 
 ## [Unreleased]
 
+### Documentation — 2026-12-05
+
+- Use a text heading on the Fabric repository landing page. The forward source
+  tree omits two historical banners whose artwork provenance could not be
+  established. See the [source distribution decision](docs/source-distribution.md)
+  for the affected archives and package scope.
+
 ### Documentation — 2026-11-06
 
 - Refresh the README and release-compatibility consumer observations: Edge,
